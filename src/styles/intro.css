@@ -1,0 +1,42 @@
+.intro { position: fixed; inset: 0; z-index: 200; pointer-events: auto; }
+.intro-panel { position: absolute; inset: 0; will-change: transform; }
+.intro-panel-lime { background: var(--lime); }
+.intro-panel-paper { background: var(--paper); }
+.intro-panel-ink { background: var(--ink); color: var(--paper); }
+.intro-panel-ink::before { content: ''; position: absolute; inset: 0; pointer-events: none; background-image: linear-gradient(rgba(243, 245, 255, 0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(243, 245, 255, 0.05) 1px, transparent 1px); background-size: 48px 48px; -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 50%, #000, transparent 80%); mask-image: radial-gradient(ellipse 70% 60% at 50% 50%, #000, transparent 80%); }
+
+.intro-ui { --fig: min(56svh, 80vw); position: absolute; inset: 0; padding: clamp(1.1rem, 3vw, 2.2rem); display: flex; flex-direction: column; }
+.intro-hud { display: flex; justify-content: space-between; gap: 1rem; font: 700 0.85rem var(--body); letter-spacing: 0.14em; text-transform: uppercase; color: var(--mute-paper); padding-right: 5.5rem; }
+
+.intro-stage { position: relative; flex: 1; display: grid; place-items: center; min-height: 0; }
+.intro-figure { grid-area: 1 / 1; margin: 0; display: flex; flex-direction: column; align-items: center; gap: 0.9rem; will-change: transform; }
+.intro-frame { position: relative; width: var(--fig); height: var(--fig); }
+.intro-canvas { width: 100%; height: 100%; display: block; }
+.intro-frame i { position: absolute; width: 28px; height: 28px; border: 0 solid var(--lime); }
+.intro-frame .c-tl { left: 0; top: 0; border-left-width: 3px; border-top-width: 3px; }
+.intro-frame .c-tr { right: 0; top: 0; border-right-width: 3px; border-top-width: 3px; }
+.intro-frame .c-bl { left: 0; bottom: 0; border-left-width: 3px; border-bottom-width: 3px; }
+.intro-frame .c-br { right: 0; bottom: 0; border-right-width: 3px; border-bottom-width: 3px; }
+.intro-status { display: flex; align-items: baseline; gap: 1rem; font: 700 0.9rem var(--body); letter-spacing: 0.14em; text-transform: uppercase; color: var(--mute-paper); }
+.intro-status b { font: 800 1.6rem var(--display); letter-spacing: -0.03em; color: var(--lime); font-variant-numeric: tabular-nums; min-width: 3.4ch; }
+
+/* name + role: hidden until the laser finishes */
+.intro-text { grid-area: 1 / 1; justify-self: end; margin-right: clamp(1rem, 6vw, 6rem); width: min(46vw, 640px); }
+.intro-name { margin: 0; display: flex; flex-wrap: nowrap; font: 800 clamp(2.6rem, 6.4vw, 6rem)/1 var(--display); letter-spacing: -0.055em; perspective: 800px; }
+.intro-name-mask { display: block; overflow: hidden; padding: 0.05em 0 0.12em; }
+.intro-name-char { display: block; opacity: 0; transform-origin: 50% 100%; }
+.intro-laserline { display: block; height: 4px; margin: 0.5rem 0 1rem; border-radius: 4px; background: var(--lime); box-shadow: 0 0 18px var(--lime), 0 0 40px rgba(212, 255, 63, 0.5); transform: scaleX(0); transform-origin: left center; }
+.intro-role { margin: 0; font: 800 clamp(1.3rem, 2.8vw, 2.3rem) var(--display); letter-spacing: -0.03em; color: var(--lime); clip-path: inset(0 100% 0 0); }
+
+.intro-bar { height: 5px; border-radius: 5px; background: rgba(243, 245, 255, 0.14); overflow: hidden; margin-top: 0.8rem; }
+.intro-bar i { display: block; height: 100%; background: var(--lime); transform: scaleX(0); transform-origin: left center; box-shadow: 0 0 12px var(--lime); }
+.intro-skip { position: absolute; right: clamp(1.1rem, 3vw, 2.2rem); top: clamp(0.9rem, 2.6vw, 2rem); background: transparent; color: var(--paper); border: 2px solid rgba(243, 245, 255, 0.4); border-radius: 999px; padding: 0.5rem 1.1rem; font: 700 0.9rem var(--body); cursor: pointer; transition: background 0.2s, color 0.2s, border-color 0.2s; }
+.intro-skip:hover { background: var(--lime); color: var(--ink); border-color: var(--lime); }
+
+@media (max-width: 899px) {
+  .intro-hud span:last-child { display: none; }
+  .intro-text { justify-self: center; align-self: end; margin: 0 0 4svh; width: min(92vw, 520px); text-align: center; }
+  .intro-name { justify-content: center; font-size: clamp(2.4rem, 13vw, 4.2rem); }
+  .intro-laserline { transform-origin: center; margin-inline: auto; width: 70%; }
+  .intro-role { text-align: center; }
+}
