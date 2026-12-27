@@ -88,10 +88,10 @@ img { max-width: 100%; height: auto; }
 .nav-resume:hover, .nav-resume:active { box-shadow: none; }
 .nav-burger { display: none; background: var(--lime); color: var(--ink); border: 0; width: 42px; height: 42px; border-radius: 50%; cursor: pointer; place-items: center; }
 .nav-sheet { position: fixed; inset: 0; z-index: 55; background: var(--cobalt); display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 0.2rem; padding: 6rem 1.5rem 3rem; }
-.nav-sheet-link { background: none; border: 0; color: var(--paper); font: 800 clamp(2.4rem, 11vw, 4rem) var(--display); letter-spacing: -0.04em; padding: 0.15rem 0; cursor: pointer; text-align: left; line-height: 1; }
+.nav-sheet-link { background: none; border: 0; color: var(--paper); font: 800 clamp(1.8rem, min(11vw, 6.5vh), 4rem) var(--display); letter-spacing: -0.04em; padding: 0.15rem 0; cursor: pointer; text-align: left; line-height: 1; }
 .nav-sheet-link.is-active { color: var(--lime); }
 .nav-sheet .btn { margin-top: 2rem; }
-@media (max-width: 1019px) {
+@media (max-width: 1139px) {
   .nav-links, .nav-resume { display: none; }
   .nav-burger { display: grid; }
   .nav-pill { width: min(100%, 420px); justify-content: space-between; }

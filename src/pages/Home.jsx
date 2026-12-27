@@ -8,6 +8,7 @@ import Skills from '../components/Skills'
 import Projects from '../components/Projects'
 import Freelance from '../components/Freelance'
 import Experience from '../components/Experience'
+import Certificates from '../components/Certificates'
 import Contact from '../components/Contact'
 import Footer from '../components/Footer'
 import Effects from '../components/Effects'
@@ -60,6 +61,7 @@ export default function Home() {
         <Projects />
         <Freelance />
         <Experience />
+        <Certificates />
         <Contact />
       </main>
       <Footer onReplayIntro={replayIntro} />

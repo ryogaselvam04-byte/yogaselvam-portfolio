@@ -19,7 +19,7 @@ export const profile = {
 export const links = {
   github: 'https://github.com/ryogaselvam04-byte',
   linkedin: 'https://www.linkedin.com/in/r-yogaselvam/',
-  portfolio: 'https://ryogaselvam04-byte.github.io/yoga-portfolio/',
+  portfolio: 'https://yogaselvam-portfolio.vercel.app/',
   email: 'mailto:ryogaselvam04@gmail.com',
   phone: 'tel:+919500405948',
   whatsapp: 'https://wa.me/919500405948',
@@ -33,6 +33,7 @@ export const navItems = [
   { id: 'projects', label: 'Projects' },
   { id: 'freelance', label: 'Freelance' },
   { id: 'experience', label: 'Experience' },
+  { id: 'certificates', label: 'Certificates' },
   { id: 'contact', label: 'Contact' },
 ]
 
@@ -94,7 +95,6 @@ export const projects = [
       'SQLite storage and a PyInstaller EXE tuned for 8GB RAM laptops',
     ],
     stack: ['Python', 'PySide6', 'Vosk', 'Piper', 'Gemini API', 'Ollama', 'SQLite'],
-    repo: 'https://github.com/ryogaselvam04-byte/jarvis',
   },
   {
     id: 'project-infinity',
@@ -113,7 +113,6 @@ export const projects = [
       'Gemini API on a Node.js backend',
     ],
     stack: ['HTML', 'CSS', 'JavaScript', 'Node.js', 'Gemini API'],
-    repo: 'https://github.com/ryogaselvam04-byte/project-infinity',
   },
   {
     id: 'ai-skin-care',
@@ -132,7 +131,6 @@ export const projects = [
       'Nearby skincare centres on a map',
     ],
     stack: ['HTML', 'CSS', 'JavaScript', 'Node.js', 'Express.js', 'MongoDB', 'Gemini API'],
-    repo: '', // paste this project's GitHub link here
   },
   {
     id: 'autosphere',
@@ -151,7 +149,6 @@ export const projects = [
       'Angular frontend with animated sections',
     ],
     stack: ['Angular', 'Node.js', 'Express.js', 'MongoDB'],
-    repo: '', // paste this project's GitHub link here
   },
   {
     id: 'weatherwise',
@@ -169,7 +166,6 @@ export const projects = [
       'Open-Meteo data enriched by Gemini',
     ],
     stack: ['Node.js', 'Express.js', 'MongoDB', 'Open-Meteo', 'Gemini API'],
-    repo: '', // paste this project's GitHub link here
   },
   {
     id: 'fake-review',
@@ -188,7 +184,6 @@ export const projects = [
       'Built-in AI chatbot',
     ],
     stack: ['Flask', 'scikit-learn', 'MySQL', 'JavaScript'],
-    repo: '', // paste this project's GitHub link here
   },
   {
     id: 'bookhive',
@@ -202,7 +197,6 @@ export const projects = [
     description: 'A book management system built on the MERN stack for cataloguing and managing a library.',
     highlights: ['MERN stack', 'Documented with introduction and database table design'],
     stack: ['MongoDB', 'Express.js', 'React', 'Node.js'],
-    repo: '', // paste this project's GitHub link here
   },
   {
     id: 'fittrack',
@@ -217,7 +211,6 @@ export const projects = [
       'A fitness management system and API that tracks fitness data with AI support. Documented through the full ideation, design, development and planning phases.',
     highlights: ['AI-powered fitness API', 'Documented across ideation, design, testing and planning'],
     stack: ['REST API', 'AI', 'JavaScript'],
-    repo: '', // paste this project's GitHub link here
   },
   {
     id: 'gift-management',
@@ -232,7 +225,6 @@ export const projects = [
       'A full-stack online gift store with a customer storefront and an admin dashboard for managing products and orders. Payments are simulated for demos.',
     highlights: ['Customer and admin roles', 'React frontend, Express API, MongoDB with Mongoose'],
     stack: ['React', 'Node.js', 'Express.js', 'MongoDB'],
-    repo: '', // paste this project's GitHub link here
   },
   {
     id: 'plant-care',
@@ -247,7 +239,6 @@ export const projects = [
       'A plant care assistant web app with a React frontend and a backend I added so the whole thing works end to end, with plant imagery and gentle animations.',
     highlights: ['React frontend with a custom backend', 'Image-rich, animated interface'],
     stack: ['React', 'Node.js'],
-    repo: '', // paste this project's GitHub link here
   },
   {
     id: 'disaster-mapping',
@@ -262,7 +253,6 @@ export const projects = [
       'A disaster impact mapping system planned around React, Tailwind CSS, Leaflet and Chart.js on the frontend, Node.js with Express and a Python FastAPI service on the backend, scikit-learn for the ML layer and MongoDB for storage.',
     highlights: ['Leaflet and OpenStreetMap maps', 'Chart.js dashboards', 'Python ML service with scikit-learn'],
     stack: ['React', 'Tailwind CSS', 'Leaflet', 'Node.js', 'FastAPI', 'scikit-learn', 'MongoDB'],
-    repo: '', // paste this project's GitHub link here
   },
   {
     id: 'notice-board',
@@ -277,7 +267,6 @@ export const projects = [
       'A digital notice board system with student, staff and admin roles. The student bot explains notices, the staff bot adds notices and students, and the admin bot manages staff, students and notices. Login and signup have smooth animations and the slide changes were polished.',
     highlights: ['Role-based chatbot for students, staff and admins', 'Animated login, signup and slides'],
     stack: ['Full-Stack', 'Chatbot', 'Role-based access'],
-    repo: '', // paste this project's GitHub link here
   },
   {
     id: 'mcq-practice',
@@ -291,7 +280,6 @@ export const projects = [
     description: 'A programming MCQ practice system designed from a premium roadmap, with the abstract, requirements and table design documented.',
     highlights: ['Documented with abstract, system requirements and table design'],
     stack: ['Web App', 'MCQ Engine'],
-    repo: '', // paste this project's GitHub link here
   },
   {
     id: 'ip-radar',
@@ -305,7 +293,6 @@ export const projects = [
     description: 'A cyber-security style web page where you enter an IP address and a radar-scanner interface tracks and locates it. Delivered as a single HTML file.',
     highlights: ['Animated radar scanner UI', 'Single HTML file'],
     stack: ['HTML', 'CSS', 'JavaScript'],
-    repo: '', // paste this project's GitHub link here
   },
 ]
 
@@ -364,3 +351,217 @@ export const freelance = {
     { title: 'Launch', text: 'Deploy, hand over and keep improving.' },
   ],
 }
+
+// group: course | award | quiz. Image file: src/assets/certificates/<id>.webp
+export const certificates = [
+  {
+    "id": "nodejs-mongodb-gold",
+    "title": "AI Augmented Backend Development with Node.js and MongoDB (Gold)",
+    "issuer": "FutureSkills Prime, Nasscom",
+    "date": "Oct 2026",
+    "group": "course"
+  },
+  {
+    "id": "mean-intro",
+    "title": "Introduction to MEAN Stack",
+    "issuer": "Simplilearn SkillUp",
+    "date": "Dec 2026",
+    "group": "course"
+  },
+  {
+    "id": "mean-web-dev",
+    "title": "Web Development with the MEAN Stack",
+    "issuer": "MindLuster",
+    "date": "Dec 2026",
+    "group": "course"
+  },
+  {
+    "id": "rest-node-angular",
+    "title": "RESTful API with Node and Angular",
+    "issuer": "MindLuster",
+    "date": "Dec 2026",
+    "group": "course"
+  },
+  {
+    "id": "cybersecurity-ibm",
+    "title": "Getting Started with Cybersecurity",
+    "issuer": "IBM SkillsBuild",
+    "date": "Dec 2026",
+    "group": "course"
+  },
+  {
+    "id": "genai-ibm",
+    "title": "Generative AI in Action",
+    "issuer": "IBM SkillsBuild",
+    "date": "Sep 2026",
+    "group": "course"
+  },
+  {
+    "id": "gcp-event-driven",
+    "title": "Implement Event-Driven Messaging and Automation Workflows (skill badge)",
+    "issuer": "Google Cloud",
+    "date": "",
+    "group": "course"
+  },
+  {
+    "id": "ai-tools-novitech",
+    "title": "AI Tools for Every Learner and Job Seeker",
+    "issuer": "NoviTech R&D",
+    "date": "Nov 2026",
+    "group": "course"
+  },
+  {
+    "id": "ai-claude-be10x",
+    "title": "AI Tools and Claude Workshop",
+    "issuer": "be10x",
+    "date": "Nov 2026",
+    "group": "course"
+  },
+  {
+    "id": "uiux-novitech",
+    "title": "UI/UX Design 30 Day MasterClass",
+    "issuer": "NoviTech R&D",
+    "date": "Sep 2026",
+    "group": "course"
+  },
+  {
+    "id": "ai-intro",
+    "title": "Introduction to Artificial Intelligence",
+    "issuer": "Simplilearn SkillUp",
+    "date": "Jun 2026",
+    "group": "course"
+  },
+  {
+    "id": "java-spring",
+    "title": "Introduction to Java Spring Framework 101",
+    "issuer": "Simplilearn SkillUp",
+    "date": "Jun 2026",
+    "group": "course"
+  },
+  {
+    "id": "copilot-365",
+    "title": "Microsoft 365 Copilot Training for HR Professionals",
+    "issuer": "Simplilearn SkillUp",
+    "date": "Jun 2026",
+    "group": "course"
+  },
+  {
+    "id": "digital-app-stem",
+    "title": "Digital Application Fundamentals (STEM)",
+    "issuer": "FutureSkills Prime, Nasscom",
+    "date": "Aug 2026",
+    "group": "course"
+  },
+  {
+    "id": "java-soft-skills",
+    "title": "Java and Soft Skills",
+    "issuer": "Bhumi, supported by Stellantis",
+    "date": "May 2026",
+    "group": "course"
+  },
+  {
+    "id": "web-fundamentals",
+    "title": "Fundamentals of Web Development",
+    "issuer": "Naan Mudhalvan, Edunet",
+    "date": "Nov 2025",
+    "group": "course"
+  },
+  {
+    "id": "web-designing",
+    "title": "Web Designing",
+    "issuer": "Christ Arts and Science College",
+    "date": "Nov 2025",
+    "group": "course"
+  },
+  {
+    "id": "paper-2026",
+    "title": "Paper Presentation, First Place",
+    "issuer": "Zicomp Association, Christ College",
+    "date": "Jul 2026",
+    "group": "award"
+  },
+  {
+    "id": "chess-2025",
+    "title": "Chess, Second Place",
+    "issuer": "Spikes 2K25 Sports Meet",
+    "date": "Aug 2025",
+    "group": "award"
+  },
+  {
+    "id": "video-2025",
+    "title": "Video Documentation, First Place",
+    "issuer": "Salvo 2025 Culturals",
+    "date": "Aug 2025",
+    "group": "award"
+  },
+  {
+    "id": "paper-2025",
+    "title": "Paper Presentation",
+    "issuer": "Zicomp Association, Christ College",
+    "date": "Jul 2025",
+    "group": "award"
+  },
+  {
+    "id": "q-chandrayaan",
+    "title": "Chandrayaan-3 Mahaquiz",
+    "issuer": "MyGov, ISRO",
+    "date": "",
+    "group": "quiz"
+  },
+  {
+    "id": "q-cyber",
+    "title": "Cyber Security Awareness Quiz",
+    "issuer": "MyGov, DSCI",
+    "date": "",
+    "group": "quiz"
+  },
+  {
+    "id": "q-life",
+    "title": "Lifestyle for Environment Quiz",
+    "issuer": "MyGov, Ministry of Education",
+    "date": "",
+    "group": "quiz"
+  },
+  {
+    "id": "q-mobility",
+    "title": "Zero Pollution Mobility Quiz",
+    "issuer": "MyGov, NITI Aayog",
+    "date": "",
+    "group": "quiz"
+  },
+  {
+    "id": "q-adoption",
+    "title": "Adoption Awareness Quiz",
+    "issuer": "MyGov, CARA",
+    "date": "",
+    "group": "quiz"
+  },
+  {
+    "id": "q-cyclones",
+    "title": "Quiz on Cyclones",
+    "issuer": "MyGov, IMD",
+    "date": "",
+    "group": "quiz"
+  },
+  {
+    "id": "q-sign",
+    "title": "Sign Languages Day Quiz",
+    "issuer": "MyGov",
+    "date": "2023",
+    "group": "quiz"
+  },
+  {
+    "id": "q-swachh",
+    "title": "Swachh Bharat Mission Grameen Quiz",
+    "issuer": "MyGov",
+    "date": "",
+    "group": "quiz"
+  },
+  {
+    "id": "q-viksit",
+    "title": "Viksit Bharat 2025 Quiz",
+    "issuer": "MyGov",
+    "date": "",
+    "group": "quiz"
+  }
+]

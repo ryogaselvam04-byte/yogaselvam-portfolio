@@ -1,5 +1,5 @@
 import {
-  profile, links, skillGroups, projects, experience, education, freelance, achievements,
+  profile, links, skillGroups, projects, experience, education, freelance, achievements, certificates,
 } from './portfolio'
 
 // ---------- helpers ----------
@@ -70,6 +70,7 @@ FREELANCE: ${freelance.brand} (${freelance.tagline}). ${freelance.introThird} Se
 SKILLS:\n${skills}
 PROJECTS (${projects.length}):\n${proj}
 ACHIEVEMENTS: ${achievements.join(' ')}
+CERTIFICATES: ${certificates.filter((c) => c.group !== 'quiz').map((c) => `${c.title} (${c.issuer})`).join('; ')}
 CONTACT: email ${profile.email}, phone ${profile.phone}, LinkedIn ${links.linkedin}, GitHub ${links.github}.`
 }
 
@@ -96,6 +97,14 @@ export function localAnswer(query) {
   // about the bot
   if (hasAny(q, ['who are you', 'your name', 'what is jade', 'who is jade', 'jade'])) {
     return { text: `I am JADE, the AI assistant for ${profile.fullName}'s portfolio. I know his resume, all ${projects.length} projects and his freelance services, and I can read my answers out loud.` }
+  }
+
+  if (hasAny(q, ['certificate', 'certificates', 'certification', 'certifications', 'courses'])) {
+    const top = certificates.filter((c) => c.group === 'course').slice(0, 5)
+    return {
+      text: `He has ${certificates.length} certificates covering courses, college awards and quizzes. Recent courses:\n${top.map((c) => `• ${c.title} (${c.issuer})`).join('\n')}`,
+      actions: [{ label: 'See certificates', hash: 'certificates' }],
+    }
   }
 
   // specific project

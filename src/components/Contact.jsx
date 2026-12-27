@@ -8,7 +8,7 @@ const rows = [
   { icon: MessageCircle, label: 'WhatsApp', value: 'Chat now', href: links.whatsapp },
   { icon: Linkedin, label: 'LinkedIn', value: 'r-yogaselvam', href: links.linkedin },
   { icon: Github, label: 'GitHub', value: 'ryogaselvam04-byte', href: links.github },
-  { icon: Globe, label: 'Live portfolio', value: 'ryogaselvam04-byte.github.io/yoga-portfolio', href: links.portfolio },
+  { icon: Globe, label: 'Live portfolio', value: 'yogaselvam-portfolio.vercel.app', href: links.portfolio },
 ]
 
 export default function Contact() {
